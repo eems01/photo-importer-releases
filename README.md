@@ -34,12 +34,29 @@ Pattern: YYYY\YYYYMMDD_Input_Tag_Name\YYYYMMDD_Input_Tag_Name ###.ext
 
 ## Update
 
-Your import history and settings are kept separately from the app, so updating never touches them. Close the app on every computer first.
+Your import history and settings are kept separately from the app, so updating never touches them.
 
+**From version 0.3.0 on, use Download & install in the app.** When the app says a new version is available:
+1. It shows the backup size, where the previous version is kept, and how to go back.
+2. It downloads and verifies the update, test-starts it, and backs up your data.
+3. Then it swaps the versions and restarts. If anything fails, your current version stays as it is.
+
+The app checks this page once a day; you can turn that off in **Options**.
+
+**Updating by hand:** close the app on every computer first, then:
 - **Windows / Linux:** delete the old `PhotoImporter-Windows` (or `-Linux`) folder and unzip the new one in the same place.
 - **macOS:** unzip the new version, drag it to Applications, choose **Replace**, and run the `xattr` command again.
 
-The app checks this page once a day and tells you when a newer version is out. You can turn that off in **Options**.
+## Going back to an earlier version
+
+- **If the app starts:** go to **Options → About → Earlier versions & backups**. You can switch to the previous version that was kept, download any earlier version, or restore a data backup. Backups are made automatically before updates; the last 5 are kept.
+- **If the app won't start:** open `HOW-TO-GO-BACK.txt` and follow it. It's written for your computer and placed:
+  - next to the app folder on Windows/Linux
+  - in `~/Library/Application Support/PhotoImporter/previous/` on a Mac
+- **In short:**
+  - **Windows/Linux:** rename the `PhotoImporter` folder to `PhotoImporter.broken`, then rename `PhotoImporter.previous` to `PhotoImporter`.
+  - **Mac:** drag `PhotoImporter.app` from that `previous` folder into Applications and choose Replace, then run `xattr -cr /Applications/PhotoImporter.app`.
+- **Any version:** every released version stays available on the [releases page](../../releases).
 
 ## Terms of use
 
