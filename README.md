@@ -1,0 +1,51 @@
+# Photo Importer: downloads
+
+Photo Importer copies photos and videos from a camera memory card into dated folders named after the subject you type. It remembers what was already imported. It runs on Windows, macOS (Apple Silicon) and Linux.
+
+```text
+2026\20260815_Milky_Way\20260815_Milky_Way 001.NEF
+                        20260815_Milky_Way 001.JPG
+                        20260815_Milky_Way 002.NEF
+                        20260815_Milky_Way 001.MOV
+
+Pattern: YYYY\YYYYMMDD_Input_Tag_Name\YYYYMMDD_Input_Tag_Name ###.ext
+```
+
+- `Input_Tag_Name` is the subject you type for each group.
+- `###` numbers photos from 001 in each folder; videos have their own sequence.
+- When a shot was taken as both RAW and JPEG, both files share the number. You can choose to import RAW only, JPEG only, or both. The same choice applies to a RAW video clip recorded with an MP4/MOV copy.
+- `.ext` is the camera's own extension:
+  - RAW photos: Nikon `.NEF`, Canon `.CR3`/`.CR2`, Sony `.ARW`, Fujifilm `.RAF`, Pentax `.PEF`/`.DNG`
+  - compressed photos: `.JPG`, `.HEIF`
+  - video: `.MOV`, `.MP4`, `.MTS`
+  - RAW video: Nikon `.NEV`, Canon `.CRM`, Blackmagic `.BRAW`, RED `.R3D`
+
+**Download:** open [the latest release](../../releases/latest) and pick the zip for your system. The file name shows the version and build time, for example `PhotoImporter-macOS-0.3.0-20261201-1941.zip`.
+
+> **Free to use, at your own risk, with no support.** Please read the [terms of use](#terms-of-use) below before using it.
+
+## Install
+
+- **Windows:** unzip and run `PhotoImporter-Windows\PhotoImporter\PhotoImporter.exe`. If SmartScreen warns about an unknown app, choose **More info → Run anyway**.
+- **macOS:**
+  1. Unzip the download on the Mac and drag `PhotoImporter.app` to **Applications**. Don't run it from Dropbox or another cloud folder.
+  2. In Terminal, run `xattr -cr /Applications/PhotoImporter.app`, or right-click the app → **Open** the first time.
+- **Linux:** unzip and run `PhotoImporter-Linux/PhotoImporter/PhotoImporter`. If it complains about a Qt "xcb" plugin, run `sudo apt install libxcb-cursor0`.
+
+## Update
+
+Your import history and settings are kept separately from the app, so updating never touches them. Close the app on every computer first.
+
+- **Windows / Linux:** delete the old `PhotoImporter-Windows` (or `-Linux`) folder and unzip the new one in the same place.
+- **macOS:** unzip the new version, drag it to Applications, choose **Replace**, and run the `xattr` command again.
+
+The app checks this page once a day and tells you when a newer version is out. You can turn that off in **Options**.
+
+## Terms of use
+
+Photo Importer is free software provided "as is", without warranty of any kind, express or implied, including the warranties of merchantability, fitness for a particular purpose and non-infringement. In no event shall the author be liable for any claim, damages or other liability, including loss of photos or other data, arising from the use of this software.
+
+- **No support:** questions and feedback are read when possible, but replies, fixes, updates and new versions aren't promised.
+- **Keep backups:** keep your own copy of your photos until you've checked the imported copies. Deleting files from the memory card is optional and off by default.
+
+Using Photo Importer means you accept these terms.
