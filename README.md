@@ -20,6 +20,11 @@ Pattern: YYYY\YYYYMMDD_Input_Tag_Name\YYYYMMDD_Input_Tag_Name ###.ext
   - video: `.MOV`, `.MP4`, `.MTS`
   - RAW video: Nikon `.NEV`, Canon `.CRM`, Blackmagic `.BRAW`, RED `.R3D`
 
+Avoiding duplicates:
+- An import history records every imported file, so rescanning a card (even after the camera's file numbers reset) leaves what was already imported unchecked.
+- Before copying, the app also looks in that date's destination folders for shots already saved there (same size and contents) and offers to skip them.
+- The history grows by about 25 MB per 100,000 files. Older entries can be archived in **Options → Data Folder Maintenance**; archived imports are still recognized.
+
 **Download:** open [the latest release](../../releases/latest) and pick the zip for your system. The file name shows the version and build time, for example `PhotoImporter-macOS-0.3.0-20261201-1941.zip`.
 
 > **Free to use, at your own risk, with no support.** Please read the [terms of use](#terms-of-use) below before using it.
