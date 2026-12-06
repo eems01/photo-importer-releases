@@ -1,6 +1,6 @@
 # Photo Importer: downloads
 
-Photo Importer copies photos and videos from a camera memory card into dated folders named after the subject you type. It remembers what was already imported. It runs on Windows, macOS (Apple Silicon) and Linux.
+Photo Importer copies photos and videos from a camera memory card into dated folders named after the subject you type. It remembers what was already imported. It runs on Windows, macOS and Linux; check the [system requirements](#system-requirements) before downloading.
 
 ```text
 2026\20260815_Milky_Way\20260815_Milky_Way 001.NEF
@@ -28,6 +28,16 @@ Avoiding duplicates:
 **Download:** open [the latest release](../../releases/latest) and pick the zip for your system. The file name shows the version and build time, for example `PhotoImporter-macOS-0.3.0-20261201-1941.zip`.
 
 > **Free to use, at your own risk, with no support.** Please read the [terms of use](#terms-of-use) below before using it.
+
+## System requirements
+
+| | Runs on | Doesn't run on |
+|---|---|---|
+| **Windows** | Windows 10 or 11, 64-bit | Windows 7, 8 or 8.1; 32-bit Windows. Windows on ARM isn't tested. |
+| **macOS** | macOS 14 Sonoma or later, on a Mac with Apple Silicon (M1 or later) | Intel Macs; macOS 13 Ventura or earlier |
+| **Linux** | 64-bit PC (x86_64) with a desktop: Ubuntu 22.04 or later, Debian 12+, Fedora 36+, Linux Mint 21+, or another distribution with glibc 2.35 or later | Older distributions; ARM computers such as the Raspberry Pi |
+
+To check your Mac: Apple menu → **About This Mac** shows the chip (it must say Apple M1, M2, …) and the macOS version.
 
 ## Install
 
